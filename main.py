@@ -24,7 +24,10 @@ exit in the same symbol, and a pace keeper probes the three strongest
 12h symbols at 6% each if the book is still empty and short of the
 8-trade guardrail after bar 30. No stabilisation filter: waiting for a
 bounce confirmation cost more in missed entries than it saved in
-falling knives on every window tested.
+falling knives on every window tested. The pace keeper matters most in
+a rising tape with no washouts at all: without it the bot would sit in
+cash, miss the 8-trade guardrail, and rank below every compliant entry
+no matter how clean the capital preservation looked.
 """
 
 import os
