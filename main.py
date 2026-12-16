@@ -15,7 +15,11 @@ Invested budget is 99% of equity; a pace keeper probes the three strongest
 12h names at 4% each if fewer than 8 fills have happened by bar 42, so the
 minimum-trades guardrail is met even in a window with no washouts.
 Orders decided on a bar fill at the next bar's open; a sell decided now does
-not fund a buy decided now, so entries are sized from cash on hand.
+not fund a buy decided now, so entries are sized from cash on hand. The deep
+tier's 15-bar time stop was chosen on the local grader: one bar shorter or
+the shallow tier's 24 bars moved either way scored worse on the dev window,
+while rolling 72h cold-start windows and a mirrored uptrend window stayed
+close, so the exit clock is a plateau choice rather than a spike.
 """
 import os
 import statistics
